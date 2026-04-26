@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Exercise 1 - Cycling Color</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 40px; }
+        h1 { color: #222; }
+        #message { font-size: 3rem; font-weight: bold; margin-top: 30px; }
+    </style>
+</head>
+<body>
+
+    <h1>Exercise 1 — Cycling Color</h1>
+    <p>The text below changes color every second.</p>
+
+    <div id="message">Hello World!</div>
+
+    <script>
+        var colors = ['black', 'blue', 'green'];
+        var index = 0;
+
+        setInterval(function () {
+            index = (index + 1) % colors.length;
+            $('#message').css('color', colors[index]);
+        }, 1000);
+    </script>
+
+</body>
+</html>
